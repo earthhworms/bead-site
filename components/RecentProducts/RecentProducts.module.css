@@ -1,0 +1,44 @@
+.section {
+    width: 100%;
+    overflow: hidden;
+    padding: 24px 0 24px 24px;
+}
+
+.section h2 {
+    margin-bottom: 24px;
+}
+
+.section h4 {
+    text-transform: uppercase;
+}
+
+.carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+
+    padding: 0 0 16px; /* remove horizontal padding */
+
+    scroll-snap-type: x mandatory;
+}
+
+.card {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+
+    text-decoration: none;
+    color: inherit;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 0 8px var(--black);
+}

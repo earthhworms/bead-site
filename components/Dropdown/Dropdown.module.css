@@ -1,0 +1,50 @@
+.dropdownMenu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.dropdownMenu p {
+    margin-top: 12px;
+}
+
+.dropdownMenuButton {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    align-items: center;
+}
+
+.dropdownArrow {
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.rotated {
+    transform: rotate(90deg);
+}
+
+.dropdownContent {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.3s ease,
+                opacity 0.3s ease;
+}
+
+.dropdownContent > div {
+    overflow: hidden;
+    min-height: 0;
+}
+
+.dropdownOpen {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+

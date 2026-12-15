@@ -1,0 +1,124 @@
+.header {
+    background-color: var(--bg-dark);
+    overflow: visible;
+    position: relative;
+}
+
+.headerContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 18px 9px 18px;
+}
+
+.navContainer {
+    display: none;
+}
+
+.waveContainer {
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    overflow: hidden;
+    width: 100%;
+    z-index: 999;
+}
+
+.cartButton {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.waveTrack {
+    display: flex;
+    width: max-content;
+
+    animation: scrollWave 30s linear infinite;
+}
+
+.wave {
+    width: 1361px;
+    min-width: 1361px;
+}
+
+@keyframes scrollWave {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-1361px);
+    }
+}
+
+/* #region MOBILE MENU */
+
+.burgerButton {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: none;
+}
+
+.mobileMenu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .burgerButton {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navContainer {
+        display: none;
+    }
+
+    .mobileMenu {
+        display: grid;
+        grid-template-rows: 0fr;
+        opacity: 0;
+
+        transition:
+            grid-template-rows 0.3s ease,
+            opacity 0.3s ease;
+    }
+
+    .mobileMenuOpen {
+        grid-template-rows: 1fr;
+        opacity: 1;
+    }
+
+    .mobileMenuInner {
+        overflow: hidden;
+        min-height: 0;
+    }
+
+    .mobileMenuInner ul li a:hover {
+        color: var(--pink);
+    }
+
+    .mobileMenu ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding: 10px 24px 24px 24px;
+        margin: 0;
+    }
+
+    .mobileMenu a {
+        text-decoration: none;
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--white)
+    }
+}
+
+/* #endregion */

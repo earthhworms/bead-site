@@ -1,0 +1,267 @@
+
+/* #region */
+
+.landing {
+    background-image: url("/images/landingImg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+    padding: 0px 24px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+/* #endregion */
+
+/*
+█▀▀ █▀▀ █▄ ▄█ ▄▀▄ █▄ █ ▀█▀ ▀█▀ █▀▀ 
+▄██ ██▄ █ ▀ █ █▀█ █ ▀█  █  ▄█▄ █▄▄ 
+*/
+/* #region */
+
+.visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* #endregion */
+
+/*
+█   ▄▀▄ █▄ █ █▀▄ ▀█▀ █▄ █ █▀▀ 
+█▄▄ █▀█ █ ▀█ █▄▀ ▄█▄ █ ▀█ █▄█ 
+█ █ █ ▄▀▄ █ █ █▀▀ 
+▀▄▀▄▀ █▀█ ▀▄▀ ██▄ 
+*/
+/* #region */
+
+.waveContainer {
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+.landingWaveBottomPos {
+    bottom: 0;
+}
+
+.waveTrack {
+    display: flex;
+    width: max-content;
+
+    animation: waveScroll 35s linear infinite;
+}
+
+.wave {
+    display: block;
+    width: 1361px;
+    min-width: 1361px;
+    max-width: none;
+
+    flex-shrink: 0;
+}
+
+@keyframes waveScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-1361px);
+    }
+}
+
+/* #endregion */
+
+/*
+█▀▀ █ █ █▀▀ ▀█▀ ▄▀▄ ▀█▀ █▄ █ ▄▀▄ █▄▄ █   █▀▀ 
+▄██ █▄█ ▄██  █  █▀█ ▄█▄ █ ▀█ █▀█ █▄█ █▄▄ ██▄ 
+*/
+/* #region */
+
+.sustainableSection {
+    background-image: url("/recycle.svg");
+    background-repeat: no-repeat;
+    background-position: center right;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+
+.sustainableContainer {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sustainableTextbox {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sustainableImage {
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px var(--black);
+}
+
+/* #endregion */
+
+/*
+█▀█ █▀▀ █▀▀ ▀▄▀ █▀▀ █   █▀▀ █▀▄ 
+█▀▄ ██▄ █▄▄  █  █▄▄ █▄▄ ██▄ █▄▀ 
+*/
+/* #region */
+
+.recycledSection {
+    background-color: var(--pink);
+    margin-top: 8px;
+}
+
+.recycledImage {
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px var(--black);
+}
+
+.recycledTextBox {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.recycledContainer {
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* #endregion */
+
+/*
+█▀▀ ▄▀▄ █▀▀ █▄█ ▀█▀ █▀█ █▄ █
+█▀  █▀█ ▄██ █ █ ▄█▄ █▄█ █ ▀█
+█▀▀ ▀█▀ ▄▀▄ 
+█▄▄  █  █▀█ 
+*/
+/* #region */
+
+.fashionCtaSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    background-color: var(--bg-light);
+}
+
+.fashionCtaContainer {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    display: flex;
+    gap: 24px;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*ADD MEDIA ELEMENT FOR DESKTOP*/
+
+.fashionCtaContainer h2 {
+    inline-size: 300px;
+}
+
+.fashionCtaSection * {
+    text-align: center;
+}
+
+/* #endregion */
+
+/*
+█▀▄ █▀█ █▀█ █▀█ █▀▄ █▀█ █ █ █ █▄ █ 
+█▄▀ █▀▄ █▄█ █▀▀ █▄▀ █▄█ ▀▄▀▄▀ █ ▀█ 
+█▀▀ ▀█▀ ▄▀▄ 
+█▄▄  █  █▀█ 
+*/
+/* #region */
+
+.dropdownCtaContainer {
+    padding: 64px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.dropdownCtaImage {
+    box-shadow: #ff00b8 10px -10px;
+    border-radius: 16px;
+}
+
+.dropdownMenu h2 {
+    text-transform: uppercase;
+}
+
+/* ADD MEDIA ELEMENT FOR DESKTOP FOR DESKTOP MAKE FLEX DIRECTION ROW */
+
+
+/* #endregion */
+
+/*
+█▄ ▄█ ▄▀▄ █▀█ █▀█  █ █ █▀▀ █▀▀ 
+█ ▀ █ █▀█ █▀▄ █▄▀▄ █▄█ ██▄ ██▄ 
+*/
+/* #region */
+
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    background-color: #ff00b8;
+    color: #fff5ff;
+    padding: 10px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 20s linear infinite;
+}
+
+.marquee-track span {
+    font-size: clamp(50px, 8vw, 120px);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: 2px;
+    white-space: nowrap;
+    padding-right: 30px;
+    flex-shrink: 0;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+    }
+}
+
+/* #endregion */

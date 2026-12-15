@@ -1,0 +1,30 @@
+.footerSection {
+    background-color: var(--bg-light);
+}
+
+.footerContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 32px;
+    padding: 24px;
+}
+
+.footerNavigation {
+    list-style-type: none;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.footerNavigation li a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.footerSocials {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+}
